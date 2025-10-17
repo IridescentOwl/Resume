@@ -1,0 +1,229 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Dhairya Parikh - Master Resume
+% Built by Gemini (Resume Curator Specialist)
+% Document Class: article
+% Compatible: Overleaf (XeLaTeX/LuaLaTeX, TeX Live 2024+)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[10pt,a4paper]{article}
+
+% --- PACKAGES ---
+\usepackage[a4paper,margin=0.7in]{geometry}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{fontawesome5} % ✅ Correct modern package for Font Awesome 5
+\usepackage{xcolor}
+\usepackage{lato}
+\renewcommand*\familydefault{\sfdefault}
+\usepackage[T1]{fontenc}
+
+% --- DOCUMENT SETUP ---
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+
+% --- COLORS ---
+\definecolor{darkblue}{HTML}{000080}
+\definecolor{black}{HTML}{000000}
+
+% --- HYPERLINKS ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=darkblue,
+    urlcolor=darkblue,
+    pdftitle={Dhairya Parikh - Master Resume},
+    pdfauthor={Dhairya Parikh}
+}
+
+% --- SECTION FORMAT ---
+\titleformat{\section}
+  {\large\bfseries\color{black}\vspace{6pt}}
+  {}
+  {0pt}
+  {\MakeUppercase}
+  [\titlerule]
+
+% --- CUSTOM COMMANDS ---
+
+% Contact link command
+\newcommand{\contactlink}[2]{%
+  {\color{darkblue}\faIcon{#2}}~\href{#1}{\textcolor{darkblue}{#1}}%
+}
+
+% Resume subheading
+\newcommand{\resumeSubheading}[3]{%
+  \item
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r}
+    \textbf{#1} & \textit{#2} \\
+  \end{tabular*}%
+  \textit{#3}%
+}
+
+% Compact list environment
+\setlist[itemize]{
+  leftmargin=*,
+  label=,
+  nosep,
+  itemsep=4pt
+}
+
+% --- BEGIN DOCUMENT ---
+\begin{document}
+
+% ----------------------------
+% HEADER
+% ----------------------------
+\begin{center}
+    \textbf{\Huge Dhairya Parikh} \\[6pt]
+    \small
+    {\color{darkblue}\faMapMarker} Thapar University \hspace{1em} | \hspace{1em}
+    {\color{darkblue}\faPhone} \href{tel:+919316102594}{\textcolor{darkblue}{Phone}} \hspace{1em} | \hspace{1em}
+    {\color{darkblue}\faEnvelope} \href{mailto:ndhairyaparikh@gmail.com}{\textcolor{darkblue}{Mail}} \hspace{1em} | \hspace{1em}
+    {\color{darkblue}\faGithub} \href{https://github.com/IridescentOwl}{\textcolor{darkblue}{Github}} \\[3pt]
+    % LinkedIn moved to next line
+    {\color{darkblue}\faLinkedin} \href{https://linkedin.com/in/dhairya-parikh-dnp}{\textcolor{darkblue}{LinkedIn}}
+\end{center}
+
+
+% ----------------------------
+% EDUCATION
+% ----------------------------
+\section{Education}
+\begin{itemize}
+    \resumeSubheading
+      {B.Tech in Computer Science Engineering (2022--2026)}
+      {Patiala, Punjab}
+      {Thapar Institute of Engineering and Technology}
+      \vspace{2pt}
+      \small
+      \begin{itemize}
+          \item \textbf{CGPA:} 8.51 / 10.0
+          \item \textbf{JEE Advanced Rank:} 9,292
+          \item \textbf{JEE Mains Percentile:} 98.9 \% (Rank 12,338)
+          \item \textbf{Class 12 (GSEB):} 74.0 \%
+          \item \textbf{Class 10 (CBSE):} 90.0 \%
+      \end{itemize}
+\end{itemize}
+
+% ----------------------------
+% TECHNICAL SKILLS
+% ----------------------------
+\section{Technical Skills}
+\begin{itemize}
+    \item \textbf{AI \& Machine Learning:}
+    LLMs (Vulnerability Detection, Code Repair), Generative AI (GenAI), Stable Diffusion,
+    Fine-Tuning (LORA, QLORA, FOMAML), PyTorch, TensorFlow, Keras,
+    ControlNet Models, Vision Transformers (ViT), NLP,
+    Prompt Engineering, Latent Space Interpolation, Upscaling Models
+    
+    \item \textbf{Programming Languages:}
+    Python, C++, C, JavaScript, SQL, Bash, HTML/CSS, R, MATLAB, Lua
+    
+    \item \textbf{Tools / Platforms / OS:}
+    Linux (Arch/Ubuntu, ricing), Git, Docker, nvim/vim, VS Code, Anaconda, mamba,
+    Google Colab, ComfyUI, AUTOMATIC1111, Selenium, BeautifulSoup, Scrapy, Figma
+    
+    \item \textbf{Core CS \& Web:}
+    Data Structures \& Algorithms (DSA), OOP, DBMS (MySQL), REST APIs, JWT Authentication,
+    Database Schema Design, Indexing, Network Security, Operating Systems
+\end{itemize}
+
+% ----------------------------
+% EXPERIENCE
+% ----------------------------
+\section{Experience}
+\begin{itemize}
+    \resumeSubheading
+      {Research Intern}
+      {May 2024 -- July 2024}
+      {Summer ELC, Thapar Institute of Technology}
+      \begin{itemize}
+          \item Engineered an end-to-end LLM for automated code vulnerability detection and repair, fine-tuned from CodeBERT.
+          \item Led the full project lifecycle, from data curation (300 k samples) to model fine-tuning using LORA and FOMAML.
+          \item Implemented a parallel processing framework to accelerate training and enable real-time inference.
+      \end{itemize}
+
+    \resumeSubheading
+      {Marketing Associate Intern}
+      {Apr 2024 -- Nov 2024}
+      {not@mrp (Remote)}
+      \begin{itemize}
+          \item Drove data-driven marketing campaigns and events, generating Inr 1.5 L in revenue.
+          \item Expanded brand presence to 20 k + social impressions through targeted content strategies.
+      \end{itemize}
+\end{itemize}
+
+% ----------------------------
+% SELECTED PROJECTS
+% ----------------------------
+\section{Selected Projects}
+\begin{itemize}
+    \resumeSubheading
+      {Generative AI – Consistent Character Generation \& Workflow Optimization}
+      {}
+      {Python, Stable Diffusion, ComfyUI, ControlNet, LORA}
+      \begin{itemize}
+          \item Fine-tuned Stable Diffusion models for temporal and stylistic consistency in character generation.
+          \item Built ComfyUI / AUTOMATIC1111 pipelines with ControlNet integration and LORA style transfer.
+          \item Implemented latent space interpolation and 4 × upscaling for high-resolution outputs.
+      \end{itemize}
+
+    \resumeSubheading
+      {AI-Powered Resume Screener}
+      {}
+      {Python, Flask, NLP, Keyword Matching}
+      \begin{itemize}
+          \item Built a web-based NLP tool to rank candidate resumes against job descriptions.
+          \item Flask backend enabled batch resume processing and job description uploads.
+      \end{itemize}
+
+    \resumeSubheading
+      {Vision Transformer Fine-Tuning for Hindi VQA}
+      {}
+      {Python, PyTorch, ViT, LORA}
+      \begin{itemize}
+          \item Fine-tuned ViT on Hindi Visual Genome for regional context understanding.
+          \item Improved VQA accuracy by 15 \% on Hindi captioning tasks.
+      \end{itemize}
+
+    \resumeSubheading
+      {Data-Driven Marketing Automation}
+      {}
+      {Python, Selenium, BeautifulSoup, Pandas}
+      \begin{itemize}
+          \item Built a scraper to automate lead generation for college societies via Google search parsing.
+          \item Aggregated sponsor data into structured CSVs supporting fundraising efforts.
+      \end{itemize}
+
+    \resumeSubheading
+      {Full-Stack Library Management System}
+      {}
+      {Python, Flask, MySQL, REST API, JWT}
+      \begin{itemize}
+          \item Designed a relational database schema and secure Full-Stack architecture.
+          \item Implemented JWT authentication and optimized queries (-40 \% execution time).
+      \end{itemize}
+
+    \resumeSubheading
+      {Electronics \& IoT – Path-Tracing Buggy \& Mangonel Speedometer}
+      {}
+      {Arduino (C/C++), IR \& Ultrasonic Sensors}
+      \begin{itemize}
+          \item Programmed an Arduino Uno for autonomous path-tracing and obstacle avoidance.
+          \item Built a sensor system to measure rotational speed of a mangonel arm using IR pairs.
+      \end{itemize}
+\end{itemize}
+
+% ----------------------------
+% LEADERSHIP / ACTIVITIES
+% ----------------------------
+\section{Leadership \& Extracurricular Activities}
+\begin{itemize}
+    \item \textbf{Fundraising \& Marketing:} Secured Inr 50 k in sponsorships for college societies.
+    \item \textbf{Web Development:} Designed the official \textbf{Thapar Movie Club} website (HTML/CSS/JS).
+    \item \textbf{Personal Interests:} Volleyball tournaments, marathons, calisthenics; certified Tabla artist.
+\end{itemize}
+
+\end{document}
+
